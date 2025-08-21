@@ -1,0 +1,63 @@
+ mean radius  mean texture  mean perimeter  mean area  ...  worst concavity  worst concave points  worst symmetry  worst fractal dimension
+289        11.37         18.89           72.17      396.0  ...          0.07529               0.06203          0.3267                  0.06994
+181        21.09         26.57          142.70     1311.0  ...          0.67800               0.29030          0.4098                  0.12840
+561        11.20         29.37           70.67      386.0  ...          0.00000               0.00000          0.1566                  0.05905
+344        11.71         15.45           75.03      420.3  ...          0.10870               0.07864          0.2765                  0.07806
+286        11.94         20.76           77.87      441.0  ...          0.23650               0.11550          0.2465                  0.09981
+
+[5 rows x 30 columns]
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 569 entries, 0 to 568
+Data columns (total 30 columns):
+ #   Column                   Non-Null Count  Dtype  
+---  ------                   --------------  -----  
+ 0   mean radius              569 non-null    float64
+ 1   mean texture             569 non-null    float64
+ 2   mean perimeter           569 non-null    float64
+ 3   mean area                569 non-null    float64
+ 4   mean smoothness          569 non-null    float64
+ 5   mean compactness         569 non-null    float64
+ 6   mean concavity           569 non-null    float64
+ 7   mean concave points      569 non-null    float64
+ 8   mean symmetry            569 non-null    float64
+ 9   mean fractal dimension   569 non-null    float64
+ 10  radius error             569 non-null    float64
+ 11  texture error            569 non-null    float64
+ 12  perimeter error          569 non-null    float64
+ 13  area error               569 non-null    float64
+ 14  smoothness error         569 non-null    float64
+ 15  compactness error        569 non-null    float64
+ 16  concavity error          569 non-null    float64
+ 17  concave points error     569 non-null    float64
+ 18  symmetry error           569 non-null    float64
+ 19  fractal dimension error  569 non-null    float64
+ 20  worst radius             569 non-null    float64
+ 21  worst texture            569 non-null    float64
+ 22  worst perimeter          569 non-null    float64
+ 23  worst area               569 non-null    float64
+ 24  worst smoothness         569 non-null    float64
+ 25  worst compactness        569 non-null    float64
+ 26  worst concavity          569 non-null    float64
+ 27  worst concave points     569 non-null    float64
+ 28  worst symmetry           569 non-null    float64
+ 29  worst fractal dimension  569 non-null    float64
+dtypes: float64(30)
+memory usage: 133.5 KB
+None
+       mean radius  mean texture  mean perimeter    mean area  ...  worst concavity  worst concave points  worst symmetry  worst fractal dimension
+count   569.000000    569.000000      569.000000   569.000000  ...       569.000000            569.000000      569.000000               569.000000
+mean     14.127292     19.289649       91.969033   654.889104  ...         0.272188              0.114606        0.290076                 0.083946
+std       3.524049      4.301036       24.298981   351.914129  ...         0.208624              0.065732        0.061867                 0.018061
+min       6.981000      9.710000       43.790000   143.500000  ...         0.000000              0.000000        0.156500                 0.055040
+25%      11.700000     16.170000       75.170000   420.300000  ...         0.114500              0.064930        0.250400                 0.071460
+50%      13.370000     18.840000       86.240000   551.100000  ...         0.226700              0.099930        0.282200                 0.080040
+75%      15.780000     21.800000      104.100000   782.700000  ...         0.382900              0.161400        0.317900                 0.092080
+max      28.110000     39.280000      188.500000  2501.000000  ...         1.252000              0.291000        0.663800                 0.207500
+
+[8 rows x 30 columns]
+     target
+300       0
+390       1
+281       1
+329       0
+461       0
